@@ -1,0 +1,73 @@
+<svg viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="1000" height="400" fill="#87CEEB"/>
+  
+  <!-- Grass -->
+  <rect y="400" width="1000" height="200" fill="#90EE90"/>
+  
+  <!-- Sun -->
+  <circle cx="900" cy="80" r="40" fill="#FFD700"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="150" cy="60" rx="40" ry="25" fill="#FFFFFF"/>
+  <ellipse cx="180" cy="70" rx="35" ry="20" fill="#FFFFFF"/>
+  <ellipse cx="120" cy="70" rx="30" ry="20" fill="#FFFFFF"/>
+  
+  <ellipse cx="750" cy="100" rx="45" ry="28" fill="#FFFFFF"/>
+  <ellipse cx="790" cy="110" rx="38" ry="22" fill="#FFFFFF"/>
+  <ellipse cx="710" cy="110" rx="35" ry="22" fill="#FFFFFF"/>
+  
+  <!-- House Body -->
+  <rect x="300" y="280" width="400" height="200" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+  
+  <!-- Roof -->
+  <polygon points="300,280 500,80 700,280" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Door -->
+  <rect x="460" y="380" width="80" height="100" fill="#654321" stroke="#3D2817" stroke-width="2"/>
+  <circle cx="530" cy="430" r="5" fill="#FFD700"/>
+  
+  <!-- Windows -->
+  <rect x="330" y="320" width="50" height="50" fill="#87CEEB" stroke="#333" stroke-width="2"/>
+  <line x1="355" y1="320" x2="355" y2="370" stroke="#333" stroke-width="2"/>
+  <line x1="330" y1="345" x2="380" y2="345" stroke="#333" stroke-width="2"/>
+  
+  <rect x="620" y="320" width="50" height="50" fill="#87CEEB" stroke="#333" stroke-width="2"/>
+  <line x1="645" y1="320" x2="645" y2="370" stroke="#333" stroke-width="2"/>
+  <line x1="620" y1="345" x2="670" y2="345" stroke="#333" stroke-width="2"/>
+  
+  <!-- Chimney -->
+  <rect x="650" y="150" width="30" height="130" fill="#A0522D" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Garden Bed 1 (Left) -->
+  <rect x="100" y="420" width="120" height="80" fill="#8B7355" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Garden Bed 2 (Right) -->
+  <rect x="780" y="420" width="120" height="80" fill="#8B7355" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Flowers in left garden -->
+  <circle cx="130" cy="450" r="3" fill="#FF69B4"/>
+  <circle cx="130" cy="445" r="5" fill="#FF1493"/>
+  <line x1="130" y1="450" x2="130" y2="460" stroke="#228B22" stroke-width="1"/>
+  
+  <circle cx="160" cy="460" r="3" fill="#FFD700"/>
+  <circle cx="160" cy="455" r="5" fill="#FFA500"/>
+  <line x1="160" y1="460" x2="160" y2="470" stroke="#228B22" stroke-width="1"/>
+  
+  <!-- Flowers in right garden -->
+  <circle cx="810" cy="450" r="3" fill="#FF69B4"/>
+  <circle cx="810" cy="445" r="5" fill="#FF1493"/>
+  <line x1="810" y1="450" x2="810" y2="460" stroke="#228B22" stroke-width="1"/>
+  
+  <circle cx="840" cy="460" r="3" fill="#FFD700"/>
+  <circle cx="840" cy="455" r="5" fill="#FFA500"/>
+  <line x1="840" y1="460" x2="840" y2="470" stroke="#228B22" stroke-width="1"/>
+  
+  <!-- Tree 1 -->
+  <rect x="80" y="250" width="20" height="100" fill="#8B4513"/>
+  <circle cx="90" cy="240" r="50" fill="#228B22"/>
+  
+  <!-- Tree 2 -->
+  <rect x="900" y="270" width="20" height="80" fill="#8B4513"/>
+  <circle cx="910" cy="260" r="45" fill="#228B22"/>
+</svg>
